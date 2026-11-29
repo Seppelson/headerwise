@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Headerwise: HTTP Header Editor for Chrome, Edge and Firefox</title>
+    <meta name="description" content="Add, change or remove HTTP request headers while you develop and test. Local-only: no account, no ads, no tracking." />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <img src="img/icon-128.png" alt="" />
+        <a class="name" href="./">Headerwise</a>
+        <nav><a href="#pricing">Pricing</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
+      </header>
+
+      <section class="hero">
+        <h1>Edit HTTP headers.<br />Nothing else.</h1>
+        <p>Headerwise adds, changes or removes request headers in your browser: auth tokens, feature flags, request IDs, language. It runs entirely on your computer. No account, no ads, no tracking.</p>
+        <div class="cta">
+          <!-- RELEASE: replace with the live store links after approval -->
+          <a class="btn" href="#install" id="install">Add to Chrome</a>
+          <a class="btn secondary" href="#install">Edge</a>
+          <a class="btn secondary" href="#install">Firefox</a>
+        </div>
+      </section>
+
+      <img class="shot" src="img/screenshot-1-headers.png" width="1280" height="800" alt="The Headerwise popup with Authorization, X-Feature-Flag and X-Request-Id headers set and Accept-Language removed." />
+
+      <div class="grid">
+        <div class="card"><h3>Set or remove any request header</h3><p>Turn rows on and off with a checkbox. Changes apply immediately, on page loads and API calls alike.</p></div>
+        <div class="card"><h3>Only on the sites you choose</h3><p>Limit headers to <code>localhost</code> or your staging API. Headerwise asks for access to just those sites.</p></div>
+        <div class="card"><h3>Built on Chrome's safe API</h3><p>Headerwise uses <code>declarativeNetRequest</code>: the browser applies your rules, and the extension never reads your traffic.</p></div>
+        <div class="card"><h3>Private by design</h3><p>Your profiles never leave your browser. There is no analytics, no remote code and no ads, and there never will be.</p></div>
+      </div>
+
+      <img class="shot" src="img/screenshot-2-pro-profiles.png" width="1280" height="800" alt="Headerwise Pro with a profile switcher and response headers for CORS." />
+
+      <h2 id="pricing">Pricing</h2>
+      <table>
+        <thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead>
+        <tbody>
+          <tr><td>Request headers (set / remove)</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><td>Site filter, pause switch, export</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Profiles with one-click switching</td><td>1</td><td>Unlimited</td></tr>
+          <tr><td>Response headers (CORS, CSP, caching…)</td><td>–</td><td>✓</td></tr>
+          <tr><td>Import profiles from JSON</td><td>–</td><td>✓</td></tr>
+          <!-- RELEASE: confirm final prices with the owner before publishing -->
+          <tr><td>Price</td><td>Free forever</td><td>US$4/month or US$29 lifetime</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Payments are handled by <a href="https://polar.sh">Polar</a>, our merchant of record, which also handles VAT. After you buy, you receive a license key by email. Paste it into Headerwise → Settings.</p>
+
+      <h2 id="support">Support</h2>
+      <p>Questions, bugs or feature requests: email <a href="mailto:kleinwerk.dev@gmail.com">kleinwerk.dev@gmail.com</a>. We usually reply within two working days.</p>
+      <p>Lost your license key? Polar's customer portal can resend it. Refunds: contact us within 14 days of purchase.</p>
+
+      <footer>
+        Headerwise is made by an independent developer in Switzerland. · <a href="privacy.html">Privacy policy</a>
+      </footer>
+    </div>
+  </body>
+</html>
